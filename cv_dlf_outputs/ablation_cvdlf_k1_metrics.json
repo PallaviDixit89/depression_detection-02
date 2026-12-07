@@ -1,0 +1,18 @@
+{
+  "model": "cvdlf",
+  "seed": 0,
+  "k": 1,
+  "epochs_ran": 5,
+  "training_seconds": 27.46,
+  "accuracy": 97.1551724137931,
+  "precision": 96.88581314878893,
+  "recall": 97.3913043478261,
+  "f1": 97.13790112749349,
+  "specificity": 96.92307692307692,
+  "auc": 99.49461166852471,
+  "tn": 567,
+  "fp": 18,
+  "fn": 15,
+  "tp": 560,
+  "ablation": "cvdlf_k1"
+}
